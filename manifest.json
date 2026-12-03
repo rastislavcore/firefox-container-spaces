@@ -1,0 +1,37 @@
+{
+  "manifest_version": 2,
+  "name": "Container Spaces",
+  "version": "1.0.2",
+  "description": "Switch native Firefox tabs by container.",
+  "permissions": [
+    "tabs",
+    "tabHide",
+    "contextualIdentities",
+    "cookies",
+    "storage"
+  ],
+  "background": {
+    "scripts": [
+      "background.js"
+    ]
+  },
+  "browser_action": {
+    "default_title": "Switch Space",
+    "default_popup": "popup.html",
+    "default_icon": "icons/spaces.svg"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "container-spaces-local@example.invalid",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  },
+  "icons": {
+    "48": "icons/spaces.svg",
+    "96": "icons/spaces.svg"
+  }
+}
