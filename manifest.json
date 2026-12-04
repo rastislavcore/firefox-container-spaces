@@ -1,7 +1,7 @@
 {
   "manifest_version": 2,
   "name": "Container Spaces",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Switch native Firefox tabs by container.",
   "permissions": [
     "tabs",
@@ -22,7 +22,7 @@
   },
   "browser_specific_settings": {
     "gecko": {
-      "id": "container-spaces-local@example.invalid",
+      "id": "container-spaces@vasicka.eu",
       "data_collection_permissions": {
         "required": [
           "none"
